@@ -1,7 +1,15 @@
-<div data-importer="stats" align="left">
-  <img src="https://raw.githubusercontent.com/rodrigomonteiro/rodrigomonteiro/stats-output/stats.svg?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=gruvbox_light&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
-  <img src="https://raw.githubusercontent.com/rodrigomonteiro/rodrigomonteiro/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=10&theme=radical&hide_border=false&order=2&custom_title=Most%20Used%20Languages" height="150" alt="languages graph"  />
-  <img src="https://raw.githubusercontent.com/rodrigomonteiro/rodrigomonteiro/activity-graph-output/activity-graph.svg?radius=16&theme=react&area=true&order=5" height="300" alt="activity-graph graph"  />
-</div>
+[![Typing header](https://gitshine.com/typing?lines=Hi,+I%27m+Rodrigo+Monteiro+%F0%9F%91%8B&style=hero)](https://gitshine.com/widgets)
 
-###
+[![Profile views of monteiro2911](https://gitshine.com/views/monteiro2911?style=badge)](https://gitshine.com/widgets)
+
+## Tech I use
+
+[![Skills](https://gitshine.com/skills?i=java,php,css,html,mysql)](https://gitshine.com/widgets)
+
+## My GitHub
+
+[![monteiro2911's GitHub stats](https://gitshine.com/card/monteiro2911)](https://gitshine.com/stats/monteiro2911)
+
+[![monteiro2911's GitHub badges](https://gitshine.com/badges/monteiro2911)](https://gitshine.com/stats/monteiro2911#badges)
+
+See my year on GitHub: [monteiro2911's GitHub Wrapped](https://gitshine.com/wrapped/monteiro2911)
